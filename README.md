@@ -1,20 +1,40 @@
 <h1 align="center">Hi 👋, I'm Harshad Satra</h1>
-<h3 align="center">A passionate Frontend Enthusiast from India</h3>
+<h3 align="center">Technical Lead at Leah · Frontend Enthusiast from Mumbai, India</h3>
 
-I have been working as a Frontend Software Developer at DocuX for over three years, where I design and develop web applications and components using Vue.js, Nuxt.js, Node.js, AWS, and other technologies. DocuX is the first end-to-end document lifecycle management platform that empowers users to create, collaborate, control, and execute documents and contracts with ease and efficiency.
+For more than a decade I've been turning ideas into fast, interactive web experiences, from simple landing pages to complex, component-driven web applications. I've built responsive websites, marketing platforms, SaaS applications and custom CMS solutions, always aiming for experiences that feel smooth, look great and perform even better.
 
-My passion for web development goes beyond aesthetics; I strive to create web experiences that are visually captivating, functionally seamless, SEO-friendly, fully accessible, and mobile-responsive. I have a strong background in UI/UX design, application programming interfaces, and web optimization, and I constantly explore new trends and technologies to enhance user satisfaction and engagement. I enjoy working with diverse and dynamic teams, and I'm always eager to learn from others and share my insights.
+I look for the balance between design precision and technical scalability. Right now I'm focused on AI-driven web experiences that blend human-centred design with modern frameworks.
 
 ## 🚀 About Me
-- 🔭 I'm currently working as a Frontend Software Developer at DocuX.
-- 👯 I’m looking to collaborate on **Projects that gets me going**
-- 👨‍💻 All of my projects, I have worked on at [https://harshadsatra.in/projects](https://www.harshadsatra.in/projects)
-- 🚀 Learning Full Stack Web Development
-  - Exploring the ins and outs of Vue and Nuxt for dynamic front-end experiences.
-  - Navigating through the world of Vue Router for seamless page transitions.
-  - Styling with Tailwind CSS to create modern and responsive user interfaces.
-  - Building server-side applications with Node.js & Express.js.
-  - Diving into Mongo DB for efficient and scalable database management.
+- 🔭 I'm currently a **Technical Lead at Leah**, where I was previously a Senior Software Developer.
+- 🤖 I'm focused on AI-driven web experiences, and I've added Python to my toolkit.
+- 👨‍💻 See my past projects at [projects.harshadsatra.in](https://projects.harshadsatra.in)
+- 👯 I'm always up for projects that push both creative and technical boundaries.
+
+## 💡 Key Strengths
+- ⚙️ Frontend development with Vue.js, Nuxt.js, React and Next.js
+- 🎨 Pixel-perfect UI implementation and animation (GSAP, Lottie)
+- 🚀 Scalable, performance-focused architecture
+- 🧩 Custom WordPress and WooCommerce development
+- ☁️ Deployments on AWS, Vercel, DigitalOcean and Netlify
+- 🔍 SEO, analytics, and optimization for speed and ranking
+- 🤝 Team collaboration, mentoring and cross-functional communication
+
+## 💼 Experience
+| Role | Company | Period |
+|---|---|---|
+| Technical Lead | Leah | Sep 2026 – Present |
+| Senior Software Developer | Leah | Jul 2025 – Sep 2026 |
+| Frontend Software Developer | DocuX | Jun 2020 – Feb 2025 |
+| UI/JavaScript Developer (Freelance) | Croma | Jan 2018 – Dec 2020 |
+| Senior Web Developer | Yellow Slice | Jan 2018 – May 2020 |
+| PHP Developer | Appan Dukan Marketing & Services | Aug 2017 – Dec 2017 |
+| Web Developer | Yellow Slice | Sep 2013 – Aug 2017 |
+
+## 🌟 Highlight Projects
+- 🪐 **[Bridgepostworks.com](https://bridgepostworks.com)**: a custom Nuxt.js + Directus CMS site with AWS deployment and a media streaming player.
+- 🎭 **[Inordinary.in](https://inordinary.in)**: a full WordPress + WooCommerce build with a custom payment flow, an artist CMS and AWS Lightsail hosting.
+- ⚓ **[Anchor](https://github.com/harshadsatra/anchor)**: an open-source macOS menu bar utility that lists every open window across apps, searchable, with one click to jump to it (Electron + macOS Accessibility APIs, MIT).
 
 ## 🎖 github stats
 <a href="https://github.com/harshadsatra">
