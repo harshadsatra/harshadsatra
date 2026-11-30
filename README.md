@@ -7,7 +7,7 @@ My passion for web development goes beyond aesthetics; I strive to create web ex
 
 ## 🚀 About Me
 - 🔭 I'm currently working as a Frontend Software Developer at DocuX.
-- 📝 I write articles on my website [Harshad's Blog]([https://theenthusiast.dev](https://blog.harshadsatra.in/)).
+- 📝 I write articles on my website [Harshad's Blog](https://blog.harshadsatra.in/).
 - 👯 I’m looking to collaborate on **Projects that gets me going**
 - 👨‍💻 All of my projects, I have worked on at [https://harshadsatra.in/projects](https://www.harshadsatra.in/projects)
 - 🚀 Learning Full Stack Web Development
