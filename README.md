@@ -31,7 +31,6 @@ My passion for web development goes beyond aesthetics; I strive to create web ex
 - Connect with me on [Twitter](https://twitter.com/Harshadsatra)
 - Connect with me on [linkedin](https://www.linkedin.com/in/harshadsatra/)
 - Check out my [Website](https://www.harshadsatra.in/)
-- Read more of my articles on [Harshad's Blog](https://blog.harshadsatra.in/)
 
 Thanks for stopping by! Let's connect and explore the fascinating world of technology together. 🚀
 
