@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Harshad Satra</h1>
-<h3 align="center">Technical Lead at Leah · Frontend Enthusiast from Mumbai, India</h3>
+<h3 align="center">Technical Lead at Leah · Full Stack Developer from Mumbai, India</h3>
 
 For more than a decade I've been turning ideas into fast, interactive web experiences, from simple landing pages to complex, component-driven web applications. I've built responsive websites, marketing platforms, SaaS applications and custom CMS solutions, always aiming for experiences that feel smooth, look great and perform even better.
 
@@ -12,7 +12,7 @@ I look for the balance between design precision and technical scalability. Right
 - 👯 I'm always up for projects that push both creative and technical boundaries.
 
 ## 💡 Key Strengths
-- ⚙️ Frontend development with Vue.js, Nuxt.js, React and Next.js
+- ⚙️ Full stack development with Vue.js, Nuxt.js, React and Next.js on the front end, and Node.js, Laravel/PHP and Python on the back end
 - 🎨 Pixel-perfect UI implementation and animation (GSAP, Lottie)
 - 🚀 Scalable, performance-focused architecture
 - 🧩 Custom WordPress and WooCommerce development
